@@ -26,7 +26,7 @@ class Seq2SeqModelOutputLogit(Seq2SeqModelOutput):
 class DiCoWConfig(WhisperConfig):
     """This is a modified version of the `WhisperEncoder` model from the `transformers` library.
     The model has been modified to support CTC loss computation in the forward pass."""
-
+    model_type = "DiCoW"
     def __init__(
             self,
             ctc_loss_reduction: str = "mean",
