@@ -142,6 +142,6 @@ If you use this model, please cite:
 
 ## Contact
 
-For questions or collaborations:
-**BUT Speech\@FIT, Brno University of Technology**
+For questions or collaborations, feel free to email: [ipoloka@fit.vut.cz](mailto:ipoloka@fit.vut.cz)  
+**BUT Speech@FIT, Brno University of Technology**  
 GitHub: [BUTSpeechFIT](https://github.com/BUTSpeechFIT)
