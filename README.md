@@ -1,23 +1,3 @@
----
-library_name: transformers
-tags:
-- speech
-- automatic-speech-recognition
-- whisper
-- multilingual
-- fine-tuned
-- mlc-slm
-- speaker-diarization
-- meeting-transcription
-- DiCoW
-- BUT-FIT
-pipeline_tag: automatic-speech-recognition
-license: apache-2.0
-datasets:
-- microsoft/NOTSOFAR
-- edinburghcstr/ami
----
-
 # DiCoW\_v3\_MLC — BUT-FIT Model for MLC-SLM Challenge
 
 This repository contains the **DiCoW\_v3\_MLC** model developed by [BUT Speech@FIT](https://github.com/BUTSpeechFIT) for the [MLC-SLM Challenge](https://www.nexdata.ai/competition/mlc-slm). 
