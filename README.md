@@ -12,7 +12,7 @@ tags:
 - DiCoW
 - BUT-FIT
 pipeline_tag: automatic-speech-recognition
-license: apache-2.0
+license: cc-by-4.0
 datasets:
 - microsoft/NOTSOFAR
 - edinburghcstr/ami
@@ -22,6 +22,8 @@ datasets:
 
 This repository contains the **DiCoW\_v3\_MLC** model developed by [BUT Speech@FIT](https://github.com/BUTSpeechFIT) for the [MLC-SLM Challenge](https://www.nexdata.ai/competition/mlc-slm). 
 Diarization-Conditioned Whisper (DiCoW) is a novel approach to target-speaker ASR that leverages speaker diarization outputs as conditioning information.
+
+This model is available under the terms of CC BY 4.0. It incorporates an MIT-licensed base model and CC BY 4.0 licensed training data.
 
 The model is described in detail in the following papers:
 
